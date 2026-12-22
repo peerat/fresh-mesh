@@ -1,0 +1,6 @@
+# synthetic partial configuration
+/interface mesh
+add comment=FIELD-01-lan-l2 disabled=no name=field-l2
+/ip address
+add address=192.168.88.1/24 interface=ether3
+add address=10.77.33.12/24 interface=field-l2 comment=FIELD-01-lan-node

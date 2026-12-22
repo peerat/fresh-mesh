@@ -1,0 +1,37 @@
+===resource===
+version: 7.16.2 (stable)
+architecture-name: arm
+board-name: hAP ac^2
+free-memory: 72.0MiB
+free-hdd-space: 3.4MiB
+===routerboard===
+model: RBD52G-5HacD2HnD-TC
+serial-number: DEMO0002
+===packages===
+0 name=routeros version=7.16.2
+1 name=wireless version=7.16.2
+===interfaces===
+0 name=ether1 type=ether
+1 name=ether2 type=ether
+2 R name=ether3 type=ether
+3 name=ether4 type=ether
+4 name=ether5 type=ether
+5 X name=wlan1 type=wlan
+6 X name=wlan2 type=wlan
+===ports===
+===addresses===
+0 address=192.168.88.2/24 interface=ether3
+===servers===
+===clients===
+===pools===
+===ethernet===
+0 name=ether1 default-name=ether1
+1 name=ether2 default-name=ether2
+2 name=ether3 default-name=ether3
+3 name=ether4 default-name=ether4
+4 name=ether5 default-name=ether5
+===filters===
+===nat===
+===ipv6filters===
+===leases===
+===end===

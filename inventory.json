@@ -1,0 +1,5 @@
+[
+  {"id":1,"model":"RB951Ui-2HnD","role":"mesh","driver":"wireless","poe_out":"ether5"},
+  {"id":2,"model":"RBD52G-5HacD2HnD-TC","role":"mesh","driver":"wireless","poe_out":null},
+  {"id":3,"model":"RB951G-2HnD","role":"mesh","driver":"wireless","poe_out":null}
+]

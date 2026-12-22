@@ -1,0 +1,16 @@
+private/
+__pycache__/
+*.py[cod]
+*.backup
+*.rsc
+*.log
+*.key
+*.pem
+.env*
+
+*.sqlite*
+*.db
+*.pcap*
+*.p12
+*.pfx
+.venv/

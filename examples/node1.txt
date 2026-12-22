@@ -1,0 +1,36 @@
+===resource===
+version: 7.16.2 (stable)
+architecture-name: mipsbe
+board-name: RB951Ui-2HnD
+free-memory: 72.0MiB
+free-hdd-space: 81.4MiB
+===routerboard===
+model: 951Ui-2HnD
+serial-number: DEMO0001
+===packages===
+0 name=routeros version=7.16.2
+1 name=wireless version=7.16.2
+===interfaces===
+0 name=ether1 type=ether
+1 name=ether2 type=ether
+2 R name=ether3 type=ether
+3 name=ether4 type=ether
+4 name=ether5 type=ether
+5 X name=wlan1 type=wlan
+===ports===
+===addresses===
+0 address=192.168.88.1/24 interface=ether3
+===servers===
+===clients===
+===pools===
+===ethernet===
+0 name=ether1 default-name=ether1
+1 name=ether2 default-name=ether2
+2 name=ether3 default-name=ether3
+3 name=ether4 default-name=ether4
+4 name=ether5 default-name=ether5 poe-out=off
+===filters===
+===nat===
+===ipv6filters===
+===leases===
+===end===
